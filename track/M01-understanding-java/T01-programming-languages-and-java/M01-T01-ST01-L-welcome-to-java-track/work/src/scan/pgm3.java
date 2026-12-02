@@ -17,6 +17,9 @@ public class pgm3 {
         System.out.println("Enter You Name: ");
         String name = Scan.nextLine();
         System.out.println("Your Full Name is : " + name);
+
+        Scan.close();
     }
-    
+
 }
+
