@@ -1,5 +1,5 @@
 package Basic;
-public class Day2 {
+public class pgm2 {
     public static void main(String[] args){
             System.out.println("Student Name : Rahul");
             System.out.println("College Name : ABC Engineering College");

@@ -1,5 +1,5 @@
 package loops;
-public class loopsnest {
+public class pgm8 {
     public static void main(String[] args){
         
         int i = 1;

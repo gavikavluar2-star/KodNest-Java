@@ -1,5 +1,5 @@
 package Basic;
-public class Day3 {
+public class pgm3 {
     public static void main(String[] args){
         String studentName = "Rahul";
         int age = 25;

@@ -1,14 +1,17 @@
-package Practice;
-public class Program36 {
+package loops;
+public class pgm9 {
     public static void main(String[] args){
-        for(int i=1; i<=30; i++)
+        int i = 1;
+
+        do
         {
-            if(i%3 == 0)
+            if(i==6)
             {
+                i++;
                 continue;
             }
             System.out.println(i);
-        }
+            i++;
+        }while(i<=10);
     }
-    
 }

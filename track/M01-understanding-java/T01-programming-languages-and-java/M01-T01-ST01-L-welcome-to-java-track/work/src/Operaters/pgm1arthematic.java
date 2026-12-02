@@ -1,5 +1,5 @@
 package Operaters;
-public class arthmetic {
+public class pgm1arthematic {
     public static void main(String[] args){
 
         System.out.println(10 + 40);

@@ -1,5 +1,5 @@
 package Basic;
-public class switchprogram {
+public class pgm9switch {
     public static void main(String[] args){
         int num = 3;
 

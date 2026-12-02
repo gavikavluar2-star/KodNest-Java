@@ -1,5 +1,5 @@
 package loops;
-public class lops2 {
+public class pgm3 {
     public static void main(String[] args){
      int i =1;
      while(i<=30)

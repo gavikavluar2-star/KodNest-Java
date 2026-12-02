@@ -1,5 +1,5 @@
 package loops;
-public class dowhilenest {
+public class pgm6 {
     public static void main(String[] args){
         int i = 1;
         do{

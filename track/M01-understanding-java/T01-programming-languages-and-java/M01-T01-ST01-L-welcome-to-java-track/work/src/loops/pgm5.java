@@ -1,5 +1,5 @@
 package loops;
-public class lopps5 {
+public class pgm5 {
     public static void main(String[] args){
         outer : for(int i = 1; i<=5; i++)
         {

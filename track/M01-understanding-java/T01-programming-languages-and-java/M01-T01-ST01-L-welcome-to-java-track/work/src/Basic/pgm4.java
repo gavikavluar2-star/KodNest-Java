@@ -1,5 +1,5 @@
 package Basic;
-public class Demo1 {
+public class pgm4 {
     public static void main(String[]args){
         byte a = 55 ;
         short b;
