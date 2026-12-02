@@ -1,3 +1,4 @@
+package scan;
 import java.util.Scanner;
 public class scanpgm1 {
     public static void main(String[] args){
