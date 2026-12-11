@@ -1,4 +1,4 @@
-package PracticeTest;
+package Level1Practice;
 
 public class Movie {
     String movieName;

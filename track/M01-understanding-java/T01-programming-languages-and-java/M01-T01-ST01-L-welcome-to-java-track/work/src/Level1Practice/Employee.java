@@ -1,4 +1,4 @@
-package PracticeTest;
+package Level1Practice;
 
 public class Employee {
     long employeeID;
