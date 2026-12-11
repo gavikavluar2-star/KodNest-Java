@@ -20,7 +20,6 @@ public class Product {
 
     public static void main(String[] args) {
         Product p1 = new Product();
-        Product p2 = new Product();
 
         p1.ProductName = "Laptop";
         p1.productId = 101;
